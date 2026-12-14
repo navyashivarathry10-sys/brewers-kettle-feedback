@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewer's Kettle Feedback</title>
+    <link rel="stylesheet" href="bk.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Brewer's Kettle</h1>
+
+        <img src="images.jpg"
+             alt="Brewer's Kettle Coffee"
+             class="coffee-image">
+
+        <h2>Customer Feedback Form</h2>
+        <p>We value your feedback!</p>
+
+        <form id="feedbackForm">
+
+            <label>Company Name</label>
+            <input type="text" id="company"
+                   placeholder="Enter your company name" required>
+
+            <label>Which drink did you try?</label>
+            <select id="drink" required>
+                <option value="">Select drink</option>
+                <option>Coffee</option>
+                <option>Tea</option>
+                <option>Both</option>
+            </select>
+
+            <label>Which is your favourite?</label>
+            <select id="favourite" required>
+                <option value="">Select favourite</option>
+                <option>Espresso Coffee</option>
+                <option>Espresso Tea</option>
+                <option>Cappuccino</option>
+                <option>Latte</option>
+                <option>Americano</option>
+                <option>Hot Chocolate</option>
+                <option>Masala Tea</option>
+            </select>
+
+            <label>How is the taste?</label>
+            <select id="taste" required>
+                <option value="">Select opinion</option>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Need Improvement</option>
+            </select>
+
+            <label>Rate our coffee and tea (1-5)</label>
+            <select id="rating" required>
+                <option value="">Select rating</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+
+            <label>Your Remarks</label>
+            <textarea id="remarks"
+                      placeholder="Write your feedback here..."></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+    </div>
+
+    <script src="bk.js"></script>
+
+</body>
+</html>
