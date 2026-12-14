@@ -1,4 +1,4 @@
- 
+
 const form = document.getElementById("feedbackForm");
 
 const scriptURL = "https://script.google.com/macros/s/AKfycbzxqBF1F45vhy2g7WCKL5oCzBwia5po6P59FAPseKjRk0Q9jbpz5w_-CUTa-evHGjZ9MQ/exec";
@@ -23,10 +23,13 @@ form.addEventListener("submit", async function(event) {
         await fetch(scriptURL, {
             method: "POST",
             mode: "no-cors",
+            headers: {
+                "Content-Type": "text/plain;charset=utf-8"
+            },
             body: JSON.stringify(feedback)
         });
 
-        alert("Thank you! Your feedback has been submitted.");
+        alert("Thank you! Please check your Google Sheet for the response.");
         form.reset();
 
     } catch (error) {
